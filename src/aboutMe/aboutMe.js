@@ -64,7 +64,16 @@ const AboutMe = () => {
               <span className="t-dot amber" />
               <span className="t-dot green" />
             </div>
-            <span className="terminal-title">engineer_profile.json — readout</span>
+            <span className="terminal-title">kgodiso@pretoria: MINGW64 ~/portfolio (main)</span>
+          </div>
+          <div className="hero-bash-lines">
+            <div className="hero-bash-cmd">
+              <span className="hb-user">kgodiso@pretoria</span>
+              <span className="hb-env"> MINGW64 </span>
+              <span className="hb-path">~/portfolio</span>
+              <span className="hb-branch"> (main)</span>
+              <span> $ cat ./engineer_profile.txt</span>
+            </div>
           </div>
           <p className="prf-summary">
             <Typewriter

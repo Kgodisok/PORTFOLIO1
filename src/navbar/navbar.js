@@ -17,6 +17,7 @@ const NavBar = () => {
           <a href="#showcase">360° Lab</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
+          <a href="#terminal">CLI</a>
           <a href="#education">Education</a>
           <a href="#contacts">Contacts</a>
         </div>
