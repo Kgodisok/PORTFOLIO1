@@ -28,7 +28,7 @@ const AboutMe = () => {
               Matsepe <span className="hero-name-accent">Kgodiso</span>
             </h1>
             <p className="hero-role">
-              Full-Stack Developer &bull; Founder of FindRooms &bull; Meta Certified
+              DJ &amp; Software Engineer &bull; Founder of FindRooms &bull; Meta Certified
             </p>
 
             <div className="hero-metrics">
