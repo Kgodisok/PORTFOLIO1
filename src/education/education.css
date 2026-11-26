@@ -1,129 +1,99 @@
 .education-container {
-  background-color: black;
   margin: 0 auto;
-  padding: 2rem 1.5rem;
+  padding: 68px 20px;
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
   box-sizing: border-box;
 }
 
 .education-section {
-  background-color: #000000;
-  padding: 2.5rem;
-  border: 1px solid #1e293b;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
+  max-width: 1120px;
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  padding: 2.75rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-subtle);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
   width: 100%;
+  text-align: left;
+  overflow: hidden;
+}
+
+.education-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 40px;
+  right: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
 }
 
 .section-title {
-  font-size: 2rem;
-  color: white;
-  margin-bottom: 1.5rem;
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--text-primary);
+  margin: 0 0 1.5rem 0;
+  font-weight: 700;
   letter-spacing: -0.025em;
 }
 
 .section-divider {
   border: 0;
   height: 1px;
-  background: linear-gradient(to right, #1e293b, #334155, #1e293b);
-  margin: 3rem 0;
-}
-
-.education-card {
-  display: flex;
-  gap: 1.5rem;
-  padding: 1.75rem;
-  align-items: center;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.education-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: black;
-  padding: 0.75rem;
-  border-radius: 50%;
-}
-
-.education-info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
-
-.education-info p {
-  margin: 0;
-  display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-}
-
-.education-info strong {
-  color: #2275ea;
-  font-size: 0.9rem;
-}
-
-.education-info span {
-  color: #f1f5f9;
-  font-weight: 500;
-}
-
-.date-group {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: 0.25rem;
-}
-
-.date-group p {
-  display: flex;
-  align-items: center;
+  background: linear-gradient(to right, transparent, var(--border-subtle), transparent);
+  margin: 2.75rem 0;
 }
 
 .certifications-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
+  gap: 1.35rem;
 }
 
 .certificate-card {
-  background: #0f172a;
-  border: 1px solid gold;
+  position: relative;
+  background: linear-gradient(160deg, rgba(16, 19, 27, 0.92), rgba(7, 8, 12, 0.98));
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s;
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .certificate-card:hover {
   transform: translateY(-4px);
-  border-color: #2275ea;
+  border-color: var(--border-accent);
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.62),
+    0 0 22px rgba(212, 175, 55, 0.08);
 }
 
 .certificate-card h4 {
-  margin: 0 0 1.5rem 0;
-  color: #f8fafc;
-  font-size: 1.1rem;
+  margin: 0 0 1.25rem 0;
+  color: var(--text-primary);
+  font-size: 1.02rem;
   line-height: 1.5;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .certificate-card p {
-  color: #ffffff;
+  color: var(--text-secondary);
   margin: 0.35rem 0;
   line-height: 1.6;
 }
 
 .certificate-card strong {
-  color: #ffffff;
+  color: var(--accent-gold-light);
 }
 
 .certificate-buttons {
@@ -134,57 +104,47 @@
 .btn {
   flex: 1;
   text-align: center;
-  padding: 0.65rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 500;
+  padding: 0.65rem 0.95rem;
+  font-size: 0.84rem;
+  font-weight: 600;
   text-decoration: none;
+  border-radius: 9px;
   transition: all 0.2s ease;
 }
 
 .view-btn {
-  background-color: #3b82f6;
-  color: #ffffff;
-  border: 1px solid gold;
+  background: rgba(212, 175, 55, 0.14);
+  color: var(--accent-gold-light);
+  border: 1px solid rgba(212, 175, 55, 0.42);
 }
 
 .view-btn:hover {
-  background-color: #2563eb;
-  box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
-  border: 1px solid gold;
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: #050608;
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.35);
 }
 
 .download-btn {
-  background-color: transparent;
-  color: gold;
-  border: 1px solid #2563eb;
+  background-color: rgba(255, 255, 255, 0.03);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
 }
 
 .download-btn:hover {
-  background-color: #1e293b;
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
   color: #ffffff;
-  
 }
 
 @media (max-width: 640px) {
   .education-container {
-    padding: 1rem;
+    padding: 40px 14px;
   }
 
-  .education-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-
-  .education-info p {
-    flex-direction: column;
-    gap: 0.25rem;
-  }
-  
   .education-section {
-    padding: 1.5rem 1rem;
+    padding: 1.5rem 1.1rem;
   }
-  
+
   .certificate-buttons {
     flex-direction: column;
   }

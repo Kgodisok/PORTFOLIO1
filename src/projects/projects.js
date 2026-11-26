@@ -1,27 +1,57 @@
 import {
-    SiReact,
-    SiJson,
-    SiNodedotjs, 
-    SiExpress,
-    SiMysql
+  SiReact,
+  SiJson,
+  SiNodedotjs,
+  SiExpress,
+  SiMysql,
 } from "react-icons/si";
-import { FaLaptopCode } from "react-icons/fa";
+import { FaLaptopCode, FaExternalLinkAlt } from "react-icons/fa";
 import './projects.css';
 
 const Projects = () => {
-    return (
-        <div id="projects" className="projects">
-            <h1 style={{fontWeight: '450'}}>Projects</h1>
-            <FaLaptopCode color="white" size={45}/>
-            <h3><u>Findrooms | Portmat – Accommodation Marketplace</u></h3>
-            <p className="skill-item-project"><strong><h3>Tech Stack:</h3> </strong> React <SiReact size={30} color="#61DBFB"/>, Node <SiNodedotjs size={30} color="#68A063"/>, Express <SiExpress size={30}/>, MySQL <SiMysql size={40} color="#00758F" /> & JSON <SiJson size={22}/></p>
-            <div className="project-content">
-            <p>Founder & Developer – FindRooms | Portmat
-                Independently founded, developed, and deployed FindRooms, a full-stack accommodation platform connecting people with accommodation listings across South Africa. Built a responsive React frontend and a Node.js/Express.js backend, integrating Supabase for database management. Implemented dynamic accommodation listings, search and filtering functionality, and React Lazy Loading and Suspense to improve loading performance and user experience. Managed the entire development lifecycle, from concept and implementation to deployment and production hosting.
-            </p></div>
-            <a href="https://www.findrooms.co.za"><button className="live-btn">View Project</button></a>
+  return (
+    <section id="projects" className="projects-section">
+      <div className="projects-header">
+        <span className="section-eyebrow">DEPLOYED SYSTEMS</span>
+        <h2 className="section-heading">Featured Engineering Project</h2>
+      </div>
+
+      <div className="project-card">
+        <div className="project-card-top">
+          <div className="project-icon-badge">
+            <FaLaptopCode color="#d4af37" size={28} />
+          </div>
+          <div className="project-title-block">
+            <span className="project-status">PRODUCTION // LIVE</span>
+            <h3>FindRooms | Portmat — Accommodation Marketplace</h3>
+          </div>
         </div>
-    )
-}
+
+        <p className="project-description">
+          Founder &amp; Developer — Independently architected, built, and deployed FindRooms, a full-stack accommodation platform connecting people with listings across South Africa. Built a responsive React frontend with Lazy Loading and Suspense alongside a Node.js/Express.js API and Supabase/MySQL data layer, implementing dynamic search, filtering, and end-to-end production hosting.
+        </p>
+
+        <div className="project-stack-row">
+          <span className="stack-chip"><SiReact size={16} color="#61DBFB" /> React</span>
+          <span className="stack-chip"><SiNodedotjs size={16} color="#68A063" /> Node.js</span>
+          <span className="stack-chip"><SiExpress size={16} color="#e2e8f0" /> Express</span>
+          <span className="stack-chip"><SiMysql size={18} color="#38bdf8" /> MySQL</span>
+          <span className="stack-chip"><SiJson size={15} color="#fbbf24" /> JSON</span>
+        </div>
+
+        <div className="project-actions">
+          <a
+            href="https://www.findrooms.co.za"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="live-btn"
+          >
+            View Live System <FaExternalLinkAlt size={13} />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
 
 export default Projects;

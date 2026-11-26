@@ -22,123 +22,133 @@ import {
 import { FaJava, FaAws, FaFileExcel } from "react-icons/fa";
 import { VscVscode } from "react-icons/vsc";
 
-import './webDevSkills.css'
+import './webDevSkills.css';
 
 const WebDev = () => {
   return (
     <section id="skills" className="skills-section">
-      <h1>Technical Skills</h1>
+      <div className="skills-header">
+        <span className="section-eyebrow">TECHNICAL ARCHITECTURE</span>
+        <h2 className="section-heading">Engineering Stack &amp; Tooling</h2>
+        <p className="section-subtitle">
+          Core languages, full-stack frameworks, relational data stores, and cloud tooling used to design and ship production systems.
+        </p>
+      </div>
 
       <div className="skills-grid">
-
         <div className="skill-card">
-          <h3>Programming Languages</h3>
+          <div className="skill-card-head">
+            <span className="module-code">MOD_01</span>
+            <h3>Programming Languages</h3>
+          </div>
           <div className="skill-list">
             <div className="skill-item">
-              <SiPython size={22} color="#306998" /> Python
+              <SiPython size={20} color="#38bdf8" /> Python
             </div>
             <div className="skill-item">
-              <SiJavascript size={22} color="#f0db4f" /> JavaScript(ES6+)
+              <SiJavascript size={20} color="#facc15" /> JavaScript (ES6+)
             </div>
             <div className="skill-item">
-              <FaJava size={22} color="#007396" /> Java
+              <FaJava size={20} color="#f97316" /> Java
             </div>
             <div className="skill-item">
-              <SiCplusplus size={22} color="black" /> C++
+              <SiCplusplus size={20} color="#60a5fa" /> C++
             </div>
           </div>
         </div>
 
-      
         <div className="skill-card">
-          <h3>Front‑End</h3>
-          <div className="skill-list">
-            <div className="skill-item">
-              <SiHtml5 size={22} color="#e34c26" /> HTML5
-            </div>
-            <div className="skill-item">
-              <SiCss size={22} color="#264de4" /> CSS3
-            </div>
-            
-            <div className="skill-item">
-              <SiTypescript size={22} color="#3178C6" /> TypeScript
-            </div>
-            <div className="skill-item">
-              <SiReact size={22} color="#61DBFB" /> React
-            </div>
-
-            <div className="skill-item">
-              <SiAngular size={22} color="#DD0031" /> Angular
-            </div>
-
-
-            
+          <div className="skill-card-head">
+            <span className="module-code">MOD_02</span>
+            <h3>Front-End Systems</h3>
           </div>
-        </div>
-
-       
-        <div className="skill-card">
-          <h3>Back‑End</h3>
           <div className="skill-list">
             <div className="skill-item">
-              <SiFlask size={22} color="black" /> Flask API
+              <SiHtml5 size={20} color="#f97316" /> HTML5
             </div>
             <div className="skill-item">
-              <SiDjango size={22} color="#6DB33F" /> Django
+              <SiCss size={20} color="#38bdf8" /> CSS3
             </div>
             <div className="skill-item">
-              <SiNodedotjs size={22} color="#68A063" /> Node
+              <SiTypescript size={20} color="#3b82f6" /> TypeScript
             </div>
             <div className="skill-item">
-              <SiExpress size={22} color="black"/> Express
+              <SiReact size={20} color="#61DBFB" /> React
             </div>
             <div className="skill-item">
-              <SiSpringboot size={22} color="#6DB33F" /> Spring Boot
+              <SiAngular size={20} color="#ef4444" /> Angular
             </div>
           </div>
         </div>
 
-        
         <div className="skill-card">
-          <h3>Databases</h3>
+          <div className="skill-card-head">
+            <span className="module-code">MOD_03</span>
+            <h3>Back-End &amp; APIs</h3>
+          </div>
           <div className="skill-list">
             <div className="skill-item">
-              <SiMysql size={22} color="#00758F" /> MySQL
+              <SiFlask size={20} color="#e2e8f0" /> Flask API
             </div>
             <div className="skill-item">
-              <SiPostgresql size={22} color="#336791" /> PostgreSQL
+              <SiDjango size={20} color="#4ade80" /> Django
             </div>
             <div className="skill-item">
-              <SiJson size={22} color="#4A4A4A" /> JSON
+              <SiNodedotjs size={20} color="#68A063" /> Node.js
+            </div>
+            <div className="skill-item">
+              <SiExpress size={20} color="#e2e8f0" /> Express.js
+            </div>
+            <div className="skill-item">
+              <SiSpringboot size={20} color="#6DB33F" /> Spring Boot
             </div>
           </div>
         </div>
 
-       
         <div className="skill-card">
-          <h3>Development Tools/ Productivity</h3>
-          <div className="skill-item">
-            <VscVscode size={22} color="#007ACC" /> VS Code
-          </div>
-          <div className="skill-item">
-            <FaAws size={22} color="#FF9900" /> AWS
-          </div>
-          <div className="skill-item">
-            <FaFileExcel size={22} color="#217346" /> MS Excel
+          <div className="skill-card-head">
+            <span className="module-code">MOD_04</span>
+            <h3>Databases &amp; Data</h3>
           </div>
           <div className="skill-list">
             <div className="skill-item">
-              <SiGit size={22} color="#F05032" /> Git
+              <SiMysql size={20} color="#38bdf8" /> MySQL
             </div>
             <div className="skill-item">
-              <SiGithub size={22} color="black" /> GitHub
+              <SiPostgresql size={20} color="#60a5fa" /> PostgreSQL
             </div>
             <div className="skill-item">
-              <SiFigma size={22} color="#F24E1E" /> Figma
+              <SiJson size={20} color="#fbbf24" /> JSON
             </div>
           </div>
         </div>
 
+        <div className="skill-card">
+          <div className="skill-card-head">
+            <span className="module-code">MOD_05</span>
+            <h3>Cloud &amp; DevOps Tooling</h3>
+          </div>
+          <div className="skill-list">
+            <div className="skill-item">
+              <VscVscode size={20} color="#38bdf8" /> VS Code
+            </div>
+            <div className="skill-item">
+              <FaAws size={20} color="#fbbf24" /> AWS (S3, EC2, Lambda, DynamoDB)
+            </div>
+            <div className="skill-item">
+              <FaFileExcel size={20} color="#4ade80" /> MS Excel
+            </div>
+            <div className="skill-item">
+              <SiGit size={20} color="#f97316" /> Git
+            </div>
+            <div className="skill-item">
+              <SiGithub size={20} color="#f8fafc" /> GitHub
+            </div>
+            <div className="skill-item">
+              <SiFigma size={20} color="#f472b6" /> Figma
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

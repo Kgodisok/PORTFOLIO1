@@ -5,27 +5,76 @@ import "./aboutMe.css";
 const AboutMe = () => {
   const data = usePortfolioData();
 
-  if (!data) return <div>Loading...</div>;
+  if (!data) return <div className="hero-loading">Initializing telemetry...</div>;
 
   return (
-    <section id="about">
-      <div className="aboutContent">
-        <div className="image-and-name">
-          <p className="myName">Matsepe Kgodiso</p>
-          <img
-            src="/images/profilePhoto.png"
-            alt={data.name}
-          />
+    <section id="about" className="hero-section">
+      <div className="hero-container">
+        <div className="hero-top">
+          <div className="hero-avatar-wrap">
+            <div className="avatar-ring" />
+            <img
+              src="/images/profilePhoto.png"
+              alt={`${data.name} ${data.surname}`}
+              className="hero-avatar"
+            />
+          </div>
+
+          <div className="hero-identity">
+            <span className="section-eyebrow">
+              FUTURE SOFTWARE &amp; SYSTEMS ENGINEER
+            </span>
+            <h1 className="hero-name">
+              Matsepe <span className="hero-name-accent">Kgodiso</span>
+            </h1>
+            <p className="hero-role">
+              Full-Stack Developer &bull; Founder of FindRooms &bull; Meta Certified
+            </p>
+
+            <div className="hero-metrics">
+              <div className="metric-box">
+                <span className="metric-val">23+</span>
+                <span className="metric-lbl">VERIFIED CERTS</span>
+              </div>
+              <div className="metric-box">
+                <span className="metric-val">83% / 78%</span>
+                <span className="metric-lbl">MATH &amp; PHYSICS</span>
+              </div>
+              <div className="metric-box">
+                <span className="metric-val">FULL-STACK</span>
+                <span className="metric-lbl">PRODUCTION APPS</span>
+              </div>
+            </div>
+
+            <div className="hero-cta-row">
+              <a href="#showcase" className="hero-btn-primary">
+                Launch 360° Revuelto SV
+              </a>
+              <a href="#projects" className="hero-btn-secondary">
+                Inspect Engineering Work
+              </a>
+            </div>
+          </div>
         </div>
 
-        <p className="prf-summary">
-          <Typewriter
-            words={[data.myProfileSummary]}
-            loop={1}
-            cursor
-            typeSpeed={70}
-          />
-        </p>
+        <div className="terminal-card">
+          <div className="terminal-bar">
+            <div className="terminal-dots">
+              <span className="t-dot red" />
+              <span className="t-dot amber" />
+              <span className="t-dot green" />
+            </div>
+            <span className="terminal-title">engineer_profile.json — readout</span>
+          </div>
+          <p className="prf-summary">
+            <Typewriter
+              words={[data.myProfileSummary]}
+              loop={1}
+              cursor
+              typeSpeed={35}
+            />
+          </p>
+        </div>
       </div>
     </section>
   );

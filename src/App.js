@@ -1,18 +1,18 @@
 import './App.css';
 import NavBar from './navbar/navbar';
 import AboutMe from './aboutMe/aboutMe';
-import Footer from './footer/footer';
+import RevueltoShowcase from './showcase/RevueltoShowcase';
 import WebDev from './webDevSkills/webDevSkills';
-import EducationDetails from './education/education';
 import Projects from './projects/projects';
-
-
+import EducationDetails from './education/education';
+import Footer from './footer/footer';
 
 function App() {
   return (
     <div className="App">
       <NavBar />
       <AboutMe />
+      <RevueltoShowcase />
       <WebDev />
       <Projects />
       <EducationDetails />
@@ -22,12 +22,3 @@ function App() {
 }
 
 export default App;
-
-
-
-
-
-
-
-
-
