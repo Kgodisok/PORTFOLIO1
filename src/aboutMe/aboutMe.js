@@ -1,4 +1,3 @@
-import { Typewriter } from "react-simple-typewriter";
 import usePortfolioData from "../hooks/usePortfolioData";
 import "./aboutMe.css";
 
@@ -22,68 +21,46 @@ const AboutMe = () => {
 
           <div className="hero-identity">
             <span className="section-eyebrow">
-              FUTURE SOFTWARE &amp; SYSTEMS ENGINEER
+              SOFTWARE DEVELOPER
             </span>
             <h1 className="hero-name">
               Matsepe <span className="hero-name-accent">Kgodiso</span>
             </h1>
             <p className="hero-role">
-              DJ &amp; Software Engineer &bull; Founder of FindRooms &bull; Meta Certified
+              Full-stack development &bull; React &bull; Node.js &bull; Python
             </p>
 
             <div className="hero-metrics">
               <div className="metric-box">
-                <span className="metric-val">23+</span>
-                <span className="metric-lbl">VERIFIED CERTS</span>
+                <span className="metric-val">Full-Stack</span>
+                <span className="metric-lbl">DEVELOPMENT</span>
               </div>
               <div className="metric-box">
-                <span className="metric-val">83% / 78%</span>
-                <span className="metric-lbl">MATH &amp; PHYSICS</span>
+                <span className="metric-val">Meta</span>
+                <span className="metric-lbl">CERTIFIED TRAINING</span>
               </div>
               <div className="metric-box">
-                <span className="metric-val">FULL-STACK</span>
-                <span className="metric-lbl">PRODUCTION APPS</span>
+                <span className="metric-val">FindRooms</span>
+                <span className="metric-lbl">LIVE PROJECT</span>
               </div>
             </div>
 
             <div className="hero-cta-row">
-              <a href="#showcase" className="hero-btn-primary">
-                Launch 360° Revuelto SV
-              </a>
               <a href="#projects" className="hero-btn-secondary">
-                Inspect Engineering Work
+                View Projects
+              </a>
+              <a
+                href="/myDocuments/Kgodiso_Matsepe_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-btn-primary"
+              >
+                Download Resume
               </a>
             </div>
           </div>
         </div>
-
-        <div className="terminal-card">
-          <div className="terminal-bar">
-            <div className="terminal-dots">
-              <span className="t-dot red" />
-              <span className="t-dot amber" />
-              <span className="t-dot green" />
-            </div>
-            <span className="terminal-title">kgodiso@pretoria: MINGW64 ~/portfolio (main)</span>
-          </div>
-          <div className="hero-bash-lines">
-            <div className="hero-bash-cmd">
-              <span className="hb-user">kgodiso@pretoria</span>
-              <span className="hb-env"> MINGW64 </span>
-              <span className="hb-path">~/portfolio</span>
-              <span className="hb-branch"> (main)</span>
-              <span> $ cat ./engineer_profile.txt</span>
-            </div>
-          </div>
-          <p className="prf-summary">
-            <Typewriter
-              words={[data.myProfileSummary]}
-              loop={1}
-              cursor
-              typeSpeed={35}
-            />
-          </p>
-        </div>
+        <p className="prf-summary">{data.myProfileSummary}</p>
       </div>
     </section>
   );

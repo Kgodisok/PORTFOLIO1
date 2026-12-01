@@ -5,19 +5,13 @@ const NavBar = () => {
     <header className="nav-header">
       <nav className="nav-bar">
         <a href="#about" className="nav-brand">
-          <span className="brand-bracket">&lt;</span>
-          KM
-          <span className="brand-slash">{' // '}</span>
-          ENG
-          <span className="brand-bracket">&gt;</span>
+          KGODISO MATSEPE
         </a>
 
         <div className="nav-links">
           <a href="#about">About</a>
-          <a href="#showcase">360° Lab</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="#terminal">CLI</a>
           <a href="#education">Education</a>
           <a href="#contacts">Contacts</a>
         </div>

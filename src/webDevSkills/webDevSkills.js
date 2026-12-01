@@ -27,7 +27,13 @@ import './webDevSkills.css'
 const WebDev = () => {
   return (
     <section id="skills" className="skills-section">
-      <h1>Technical Skills</h1>
+      <div className="skills-header">
+        <span className="section-eyebrow">Professional Capabilities</span>
+        <h2 className="section-heading">Technical Skills</h2>
+        <p className="section-subtitle">
+          Practical competencies across software development, databases, and cloud tooling.
+        </p>
+      </div>
 
       <div className="skills-grid">
 

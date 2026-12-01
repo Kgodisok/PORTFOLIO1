@@ -4,6 +4,7 @@ import {
   SiNodedotjs,
   SiExpress,
   SiMysql,
+  SiSupabase,
 } from "react-icons/si";
 import { FaLaptopCode, FaExternalLinkAlt } from "react-icons/fa";
 import './projects.css';
@@ -34,9 +35,10 @@ const Projects = () => {
         <div className="project-stack-row">
           <span className="stack-chip"><SiReact size={16} color="#61DBFB" /> React</span>
           <span className="stack-chip"><SiNodedotjs size={16} color="#68A063" /> Node.js</span>
-          <span className="stack-chip"><SiExpress size={16} color="#e2e8f0" /> Express</span>
+          <span className="stack-chip"><SiExpress size={16} color="#f2f4f7" /> Express</span>
+          <span className="stack-chip"><SiSupabase size={16} color="#3ECF8E" /> Supabase</span>
           <span className="stack-chip"><SiMysql size={18} color="#38bdf8" /> MySQL</span>
-          <span className="stack-chip"><SiJson size={15} color="#fbbf24" /> JSON</span>
+          <span className="stack-chip"><SiJson size={15} color="#9a7b2f" /> JSON</span>
         </div>
 
         <div className="project-actions">

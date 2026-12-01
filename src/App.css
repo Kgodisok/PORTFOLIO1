@@ -1,24 +1,7 @@
 .App {
   text-align: center;
   min-height: 100vh;
-  background-color: #050608;
-  background-image:
-    radial-gradient(circle at 20% 8%, rgba(212, 175, 55, 0.08), transparent 40%),
-    radial-gradient(circle at 82% 35%, rgba(220, 38, 38, 0.06), transparent 36%),
-    repeating-linear-gradient(
-      45deg,
-      rgba(255, 255, 255, 0.014) 0px,
-      rgba(255, 255, 255, 0.014) 2px,
-      transparent 2px,
-      transparent 6px
-    ),
-    repeating-linear-gradient(
-      -45deg,
-      rgba(255, 255, 255, 0.012) 0px,
-      rgba(255, 255, 255, 0.012) 2px,
-      transparent 2px,
-      transparent 6px
-    );
+  background: var(--bg-primary);
   color: var(--text-primary);
 }
 
@@ -26,23 +9,23 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--accent-gold-light);
-  background: rgba(212, 175, 55, 0.08);
-  border: 1px solid rgba(212, 175, 55, 0.28);
-  padding: 6px 15px;
-  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
   margin-bottom: 14px;
 }
 
 .section-heading {
   font-family: var(--font-display);
   font-size: clamp(1.95rem, 3.6vw, 2.8rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
   margin: 0 0 12px 0;
 }

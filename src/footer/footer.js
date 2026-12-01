@@ -16,23 +16,23 @@ const Footer = () => {
         <h2 className="footer-heading">Contact Information</h2>
 
         <div className="footer-contact-icons">
-          <a href={`https://wa.me/${data.cellPhoneNumber[0]}`} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <a href={`https://wa.me/${data.cellPhoneNumber[0]}`} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
             <FaWhatsapp size={24} color="#22c55e" />
           </a>
-          <a href={`tel:${data.cellPhoneNumber[0]}`} aria-label="Phone">
-            <FaPhone size={22} color="#94a3b8" />
+          <a href={`tel:${data.cellPhoneNumber[0]}`} aria-label="Phone" title="Phone">
+            <FaPhone size={22} color="#1e3a5f" />
           </a>
-          <a href={`mailto:${data.emailAddress}`} aria-label="Email">
-            <FaEnvelope size={22} color="#f59e0b" />
+          <a href={`mailto:${data.emailAddress}`} aria-label="Email" title="Email">
+            <FaEnvelope size={22} color="#9a7b2f" />
           </a>
-          <a href={data.linkedIn} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <FaLinkedinIn size={22} color="#38bdf8" />
+          <a href={data.linkedIn} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <FaLinkedinIn size={22} color="#0a66c2" />
           </a>
-          <a href={data.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <SiGithub size={22} color="#f8fafc" />
+          <a href={data.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <SiGithub size={22} color="#172033" />
           </a>
-          <a href={data.x} target="_blank" rel="noopener noreferrer" aria-label="X">
-            <FaXTwitter size={22} color="#f8fafc" />
+          <a href={data.x} target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+            <FaXTwitter size={22} color="#172033" />
           </a>
         </div>
 

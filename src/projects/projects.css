@@ -13,33 +13,23 @@
   margin: 0 auto;
   padding: 36px;
   border-radius: 18px;
-  background: var(--bg-card);
+  background: #131820;
   backdrop-filter: blur(14px);
   border: 1px solid var(--border-subtle);
-  box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3);
   text-align: left;
   overflow: hidden;
   transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .project-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 32px;
-  right: 32px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent-gold), var(--accent-sv), transparent);
+  display: none;
 }
 
 .project-card:hover {
   border-color: var(--border-accent);
   transform: translateY(-4px);
-  box-shadow:
-    0 30px 70px rgba(0, 0, 0, 0.78),
-    0 0 32px rgba(212, 175, 55, 0.09);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.48);
 }
 
 .project-card-top {
@@ -62,10 +52,10 @@
 }
 
 .project-status {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  color: #4ade80;
+  color: #86d69c;
   display: block;
   margin-bottom: 5px;
 }
@@ -97,11 +87,12 @@
   gap: 8px;
   padding: 8px 15px;
   border-radius: 999px;
-  background: rgba(5, 6, 8, 0.85);
-  border: 1px solid var(--border-subtle);
-  font-family: var(--font-mono);
+  background: #202833;
+  border: 1px solid #455264;
+  font-family: var(--font-sans);
   font-size: 0.8rem;
-  color: var(--text-primary);
+  color: #f2f4f7;
+  font-weight: 700;
 }
 
 .project-actions {
