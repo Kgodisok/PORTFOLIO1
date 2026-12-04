@@ -90,3 +90,5 @@ I enjoy building products that combine technical execution with value to users. 
 ## Summary
 
 I am a motivated junior developer with a strong foundation in modern web technologies, a problem-solving mindset, and a passion for building digital solutions that matter. I am ready to learn, contribute, and grow in a collaborative software development environment.
+Dad: +27 64 615 2190
+Letxobana Laka: +27 79 111 4282
