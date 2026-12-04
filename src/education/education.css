@@ -10,12 +10,12 @@
 .education-section {
   position: relative;
   max-width: 1120px;
-  background: #10141a;
+  background: #111111;
   backdrop-filter: blur(14px);
   padding: 2.75rem;
   border-radius: 20px;
-  border: 1px solid var(--border-subtle);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.58);
   width: 100%;
   text-align: left;
   overflow: hidden;
@@ -49,8 +49,8 @@
 
 .certificate-card {
   position: relative;
-  background: #171d25;
-  border: 1px solid var(--border-subtle);
+  background: #1a1a1a;
+  border: 1px solid rgba(212, 175, 55, 0.12);
   border-radius: 14px;
   padding: 1.5rem;
   display: flex;
@@ -101,26 +101,26 @@
 }
 
 .view-btn {
-  background: #31577f;
-  color: #ffffff;
-  border: 1px solid #31577f;
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: #050505;
+  border: 1px solid var(--accent-gold);
 }
 
 .view-btn:hover {
-  background: #416d99;
-  color: #ffffff;
-  box-shadow: none;
+  background: var(--accent-gold-light);
+  color: #050505;
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.22);
 }
 
 .download-btn {
-  background-color: #202833;
+  background-color: #050505;
   color: #f2f4f7;
-  border: 1px solid #455264;
+  border: 1px solid #3b372d;
 }
 
 .download-btn:hover {
-  border-color: #9bb9dc;
-  background: #2a3543;
+  border-color: var(--accent-gold);
+  background: #0d0d0d;
   color: #ffffff;
 }
 

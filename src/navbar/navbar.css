@@ -4,11 +4,11 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(8, 10, 13, 0.96);
+  background: rgba(0, 0, 0, 0.96);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border-subtle);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.58);
 }
 
 .nav-bar {
@@ -84,7 +84,7 @@
   font-family: var(--font-sans);
   font-size: 0.72rem;
   color: var(--accent);
-  background: #171e28;
+  background: #151515;
   border: 1px solid var(--border-subtle);
   padding: 5px 11px;
   border-radius: 999px;

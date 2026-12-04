@@ -50,7 +50,7 @@ const WebDev = () => {
               <FaJava size={22} color="#007396" /> Java
             </div>
             <div className="skill-item">
-              <SiCplusplus size={22} color="black" /> C++
+              <SiCplusplus size={22} color="#d4af37" /> C++
             </div>
           </div>
         </div>
@@ -87,7 +87,7 @@ const WebDev = () => {
           <h3>Back‑End</h3>
           <div className="skill-list">
             <div className="skill-item">
-              <SiFlask size={22} color="black" /> Flask API
+              <SiFlask size={22} color="#d4af37" /> Flask API
             </div>
             <div className="skill-item">
               <SiDjango size={22} color="#6DB33F" /> Django
@@ -96,7 +96,7 @@ const WebDev = () => {
               <SiNodedotjs size={22} color="#68A063" /> Node
             </div>
             <div className="skill-item">
-              <SiExpress size={22} color="black"/> Express
+              <SiExpress size={22} color="#f2f4f7"/> Express
             </div>
             <div className="skill-item">
               <SiSpringboot size={22} color="#6DB33F" /> Spring Boot
@@ -137,7 +137,7 @@ const WebDev = () => {
               <SiGit size={22} color="#F05032" /> Git
             </div>
             <div className="skill-item">
-              <SiGithub size={22} color="black" /> GitHub
+              <SiGithub size={22} color="#f2f4f7" /> GitHub
             </div>
             <div className="skill-item">
               <SiFigma size={22} color="#F24E1E" /> Figma

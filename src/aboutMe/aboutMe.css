@@ -1,6 +1,8 @@
 .hero-section {
   padding: 140px 20px 70px 20px;
-  background: linear-gradient(135deg, rgba(30, 58, 95, 0.06), transparent 58%);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(212, 175, 55, 0.055), transparent 28%),
+    #000000;
 }
 
 .hero-loading {
@@ -69,7 +71,7 @@
 
 .hero-name {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
   font-weight: 700;
   letter-spacing: -0.03em;
   margin: 4px 0 8px 0;
@@ -99,7 +101,7 @@
   flex-direction: column;
   padding: 10px 16px;
   border-radius: 10px;
-  background: var(--bg-card);
+  background: #171717;
   border: 1px solid var(--border-subtle);
 }
 
@@ -152,7 +154,7 @@
   font-size: 0.95rem;
   text-decoration: none;
   color: var(--text-primary);
-  background: rgba(15, 23, 42, 0.7);
+  background: #111111;
   border: 1px solid var(--border-subtle);
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
@@ -163,7 +165,7 @@
 }
 
 .terminal-card {
-  background: rgba(12, 17, 27, 0.88);
+  background: #0b0b0b;
   border: 1px solid var(--border-subtle);
   border-radius: 14px;
   overflow: hidden;

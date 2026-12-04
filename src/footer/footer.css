@@ -1,8 +1,8 @@
 .contacts {
   margin-top: 40px;
   padding: 56px 20px 40px 20px;
-  border-top: 1px solid var(--border-subtle);
-  background: #172033;
+  border-top: 1px solid rgba(212, 175, 55, 0.18);
+  background: #000000;
 }
 
 .footer-inner {
@@ -15,7 +15,7 @@
 }
 
 .contacts .section-eyebrow {
-  color: #cbd6e5;
+  color: var(--accent-gold-light);
 }
 
 .footer-heading {
@@ -40,15 +40,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #ffffff;
-  border: 1px solid #ffffff;
+  background: #151515;
+  border: 1px solid rgba(212, 175, 55, 0.24);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .footer-contact-icons a:hover {
   transform: translateY(-3px);
-  border-color: #355f91;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  border-color: var(--accent-gold);
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.16);
 }
 
 .footer-location {

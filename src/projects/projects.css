@@ -13,10 +13,10 @@
   margin: 0 auto;
   padding: 36px;
   border-radius: 18px;
-  background: #131820;
+  background: #151515;
   backdrop-filter: blur(14px);
-  border: 1px solid var(--border-subtle);
-  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.62);
   text-align: left;
   overflow: hidden;
   transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
@@ -87,8 +87,8 @@
   gap: 8px;
   padding: 8px 15px;
   border-radius: 999px;
-  background: #202833;
-  border: 1px solid #455264;
+  background: #242424;
+  border: 1px solid #3a3a3a;
   font-family: var(--font-sans);
   font-size: 0.8rem;
   color: #f2f4f7;

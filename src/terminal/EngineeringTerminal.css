@@ -12,7 +12,7 @@
   max-width: 1020px;
   margin: 0 auto;
   border-radius: 18px;
-  background: linear-gradient(160deg, rgba(13, 16, 23, 0.96), rgba(5, 6, 8, 0.99));
+  background: #0d0d0d;
   border: 1px solid var(--border-subtle);
   box-shadow:
     0 28px 70px rgba(0, 0, 0, 0.78),

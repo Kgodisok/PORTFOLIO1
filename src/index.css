@@ -1,14 +1,14 @@
 :root {
-  --bg-primary: #080a0d;
-  --bg-secondary: #11151b;
-  --bg-card: #131820;
-  --bg-card-hover: #191f28;
-  --border-subtle: #303946;
-  --border-accent: #58677a;
+  --bg-primary: #000000;
+  --bg-secondary: #070707;
+  --bg-card: #10100f;
+  --bg-card-hover: #171512;
+  --border-subtle: #2d2a24;
+  --border-accent: #9c7d3a;
   --accent: #9bb9dc;
   --accent-light: #b8cce4;
-  --accent-gold: #c8a94f;
-  --accent-gold-light: #e2c978;
+  --accent-gold: #d4af37;
+  --accent-gold-light: #f0d98a;
   --accent-sv: #b42318;
   --accent-cyan: #9bb9dc;
   --text-primary: #f2f4f7;
@@ -27,6 +27,11 @@ html {
   scroll-behavior: smooth;
   background-color: var(--bg-primary);
   color: var(--text-primary);
+}
+
+#root {
+  min-height: 100vh;
+  background: #000000;
 }
 
 body {

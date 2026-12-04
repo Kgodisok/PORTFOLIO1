@@ -20,7 +20,7 @@ const Footer = () => {
             <FaWhatsapp size={24} color="#22c55e" />
           </a>
           <a href={`tel:${data.cellPhoneNumber[0]}`} aria-label="Phone" title="Phone">
-            <FaPhone size={22} color="#1e3a5f" />
+            <FaPhone size={22} color="#d4af37" />
           </a>
           <a href={`mailto:${data.emailAddress}`} aria-label="Email" title="Email">
             <FaEnvelope size={22} color="#9a7b2f" />
@@ -29,10 +29,10 @@ const Footer = () => {
             <FaLinkedinIn size={22} color="#0a66c2" />
           </a>
           <a href={data.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-            <SiGithub size={22} color="#172033" />
+            <SiGithub size={22} color="#f2f4f7" />
           </a>
           <a href={data.x} target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
-            <FaXTwitter size={22} color="#172033" />
+            <FaXTwitter size={22} color="#f2f4f7" />
           </a>
         </div>
 
