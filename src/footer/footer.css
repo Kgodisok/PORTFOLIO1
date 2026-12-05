@@ -1,74 +1,100 @@
 .contacts {
-  margin-top: 40px;
-  padding: 56px 20px 40px 20px;
-  border-top: 1px solid rgba(212, 175, 55, 0.18);
-  background: #000000;
+  position: relative;
+  margin-top: 20px;
+  padding: 66px 20px 34px;
+  border-top: 1px solid rgba(160, 170, 160, 0.18);
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(74, 222, 128, 0.055), transparent 55%),
+    linear-gradient(180deg, #111311, #0c0c0c);
 }
 
 .footer-inner {
+  display: flex;
   max-width: 900px;
   margin: 0 auto;
-  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 18px;
+  gap: 16px;
+  text-align: center;
 }
 
 .contacts .section-eyebrow {
-  color: var(--accent-gold-light);
+  margin-bottom: 0;
 }
 
 .footer-heading {
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  color: #ffffff;
   margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
 }
 
 .footer-contact-icons {
   display: flex;
+  margin-top: 6px;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 14px;
-  margin-top: 6px;
+  gap: 10px;
 }
 
 .footer-contact-icons a {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
   display: flex;
+  width: 46px;
+  height: 46px;
   align-items: center;
   justify-content: center;
-  background: #151515;
-  border: 1px solid rgba(212, 175, 55, 0.24);
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  border: 1px solid rgba(160, 170, 160, 0.19);
+  border-radius: 4px;
+  background: linear-gradient(145deg, #292b29, #151615);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.07), 0 3px 0 #05080b;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, box-shadow 180ms ease;
 }
 
 .footer-contact-icons a:hover {
   transform: translateY(-3px);
-  border-color: var(--accent-gold);
-  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.16);
+  border-color: var(--accent);
+  background: linear-gradient(145deg, #29352a, #151b16);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), 0 7px 18px rgba(74, 222, 128, 0.12);
+}
+
+.footer-contact-icons a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .footer-location {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-family: var(--font-sans);
-  font-size: 0.85rem;
-  color: #d9e2ef;
+  gap: 9px;
+  color: #b6c4c9;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  letter-spacing: 0.025em;
 }
 
 .footer-rights {
   display: flex;
+  margin-top: 9px;
+  padding-top: 17px;
   flex-direction: column;
-  gap: 4px;
-  margin-top: 8px;
+  gap: 3px;
+  border-top: 1px solid rgba(160, 170, 160, 0.12);
+  width: min(100%, 620px);
 }
 
 .footer-rights p {
   margin: 0;
-  color: #bdc8d8;
-  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 480px) {
+  .contacts {
+    padding: 52px 15px 28px;
+  }
+
+  .footer-location {
+    font-size: 0.65rem;
+  }
 }

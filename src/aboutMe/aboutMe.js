@@ -1,4 +1,5 @@
 import usePortfolioData from "../hooks/usePortfolioData";
+import HardwareShowcase from "./HardwareShowcase";
 import "./aboutMe.css";
 
 const AboutMe = () => {
@@ -10,19 +11,17 @@ const AboutMe = () => {
     <section id="about" className="hero-section">
       <div className="hero-container">
         <div className="hero-top">
-          <div className="hero-avatar-wrap">
-            <div className="avatar-ring" />
-            <img
-              src="/images/profilePhoto.png"
-              alt={`${data.name} ${data.surname}`}
-              className="hero-avatar"
-            />
-          </div>
-
           <div className="hero-identity">
-            <span className="section-eyebrow">
-              SOFTWARE DEVELOPER
-            </span>
+            <div className="hero-profile-lockup">
+              <div className="hero-avatar-wrap">
+                <img
+                  src="/images/profilePhoto.png"
+                  alt={`${data.name} ${data.surname}`}
+                  className="hero-avatar"
+                />
+              </div>
+              <span className="section-eyebrow">SOFTWARE DEVELOPER</span>
+            </div>
             <h1 className="hero-name">
               Matsepe <span className="hero-name-accent">Kgodiso</span>
             </h1>
@@ -59,6 +58,7 @@ const AboutMe = () => {
               </a>
             </div>
           </div>
+          <HardwareShowcase />
         </div>
         <p className="prf-summary">{data.myProfileSummary}</p>
       </div>
