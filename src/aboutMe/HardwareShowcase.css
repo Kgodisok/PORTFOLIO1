@@ -13,7 +13,7 @@
   box-shadow:
     0 24px 60px rgba(0, 0, 0, 0.5),
     inset 0 1px 0 rgba(255, 255, 255, 0.07),
-    inset 0 0 46px rgba(74, 222, 128, 0.035);
+    inset 0 0 46px rgba(56, 189, 248, 0.035);
   text-align: left;
   isolation: isolate;
 }
@@ -76,13 +76,18 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #4ade80;
-  box-shadow: 0 0 10px rgba(74, 222, 128, 0.8);
+  background: var(--accent-gold);
+  box-shadow: 0 0 10px rgba(250, 204, 21, 0.8);
 }
 
 .hardware-model-label,
 .hardware-drag-hint {
   color: #828782;
+}
+
+.hardware-model-label,
+.hardware-axis-y {
+  color: var(--accent-gold);
 }
 
 .hardware-canvas-wrap {
@@ -92,7 +97,7 @@
   border-top: 1px solid rgba(160, 170, 160, 0.12);
   border-bottom: 1px solid rgba(160, 170, 160, 0.12);
   background:
-    radial-gradient(ellipse at 50% 56%, rgba(74, 222, 128, 0.1), transparent 49%),
+    radial-gradient(ellipse at 50% 56%, rgba(129, 153, 135, 0.09), transparent 49%),
     radial-gradient(ellipse at 52% 112%, rgba(0, 0, 0, 0.75), transparent 58%);
 }
 
@@ -124,7 +129,7 @@
   background:
     linear-gradient(rgba(160, 170, 160, 0.06) 1px, transparent 1px),
     linear-gradient(90deg, rgba(160, 170, 160, 0.06) 1px, transparent 1px),
-    radial-gradient(ellipse at center, rgba(74, 222, 128, 0.12), transparent 62%);
+    radial-gradient(ellipse at center, rgba(56, 189, 248, 0.12), transparent 62%);
   background-size: 30px 30px, 30px 30px, 100% 100%;
   color: #c4c4c4;
   font-family: var(--font-mono);

@@ -4,7 +4,7 @@
   padding: 66px 20px 34px;
   border-top: 1px solid rgba(160, 170, 160, 0.18);
   background:
-    radial-gradient(ellipse at 50% 0, rgba(74, 222, 128, 0.055), transparent 55%),
+    radial-gradient(ellipse at 50% 0, rgba(56, 189, 248, 0.055), transparent 55%),
     linear-gradient(180deg, #111311, #0c0c0c);
 }
 
@@ -53,13 +53,13 @@
 
 .footer-contact-icons a:hover {
   transform: translateY(-3px);
-  border-color: var(--accent);
-  background: linear-gradient(145deg, #29352a, #151b16);
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), 0 7px 18px rgba(74, 222, 128, 0.12);
+  border-color: var(--accent-cyan);
+  background: linear-gradient(145deg, #263640, #151b20);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), 0 7px 18px rgba(56, 189, 248, 0.12);
 }
 
 .footer-contact-icons a:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-cyan);
   outline-offset: 3px;
 }
 

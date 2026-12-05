@@ -20,7 +20,7 @@ const Projects = () => {
       <div className="project-card">
         <div className="project-card-top">
           <div className="project-icon-badge">
-            <FaLaptopCode color="#4ade80" size={28} />
+            <FaLaptopCode color="#38bdf8" size={28} />
           </div>
           <div className="project-title-block">
             <span className="project-status">PRODUCTION // LIVE</span>

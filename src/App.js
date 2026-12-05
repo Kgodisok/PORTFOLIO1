@@ -4,6 +4,7 @@ import AboutMe from "./aboutMe/aboutMe";
 import WebDev from "./webDevSkills/webDevSkills";
 import Projects from "./projects/projects";
 import EducationDetails from "./education/education";
+import EngineeringTerminal from "./terminal/EngineeringTerminal";
 import Footer from "./footer/footer";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <AboutMe />
       <WebDev />
       <Projects />
+      <EngineeringTerminal />
       <EducationDetails />
       <Footer />
     </div>

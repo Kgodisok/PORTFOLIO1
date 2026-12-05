@@ -60,7 +60,35 @@ const AboutMe = () => {
           </div>
           <HardwareShowcase />
         </div>
-        <p className="prf-summary">{data.myProfileSummary}</p>
+        <div className="prf-summary" role="region" aria-label="Profile summary terminal">
+          <div className="prf-terminal-bar">
+            <div className="prf-terminal-dots" aria-hidden="true">
+              <span className="prf-dot prf-dot-red" />
+              <span className="prf-dot prf-dot-yellow" />
+              <span className="prf-dot prf-dot-green" />
+            </div>
+            <span className="prf-terminal-title">MINGW64 ~/portfolio/profile</span>
+          </div>
+          <div className="prf-terminal-body">
+            <div className="prf-command">
+              <span className="prf-user">kgodiso@pretoria</span>
+              <span className="prf-machine"> MINGW64 </span>
+              <span className="prf-path">~/portfolio/profile</span>
+              <span className="prf-branch"> (main)</span>
+              <span className="prf-dollar"> $ </span>
+              <span className="prf-cmd">cat about-me.txt</span>
+            </div>
+            <p className="prf-output">{data.myProfileSummary}</p>
+            <div className="prf-command prf-cursor-line" aria-hidden="true">
+              <span className="prf-user">kgodiso@pretoria</span>
+              <span className="prf-machine"> MINGW64 </span>
+              <span className="prf-path">~/portfolio/profile</span>
+              <span className="prf-branch"> (main)</span>
+              <span className="prf-dollar"> $ </span>
+              <span className="prf-cursor" />
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

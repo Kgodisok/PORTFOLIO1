@@ -23,6 +23,7 @@ const HardwareShowcase = () => {
     let cleanupScene;
     const initializeScene = async () => {
     const THREE = await import("three");
+    const { RoomEnvironment } = await import("three/addons/environments/RoomEnvironment.js");
     if (disposed) return undefined;
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
@@ -34,52 +35,55 @@ const HardwareShowcase = () => {
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.15;
+    renderer.toneMappingExposure = 1;
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFShadowMap;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     renderer.domElement.setAttribute("aria-hidden", "true");
     mount.appendChild(renderer.domElement);
 
-    scene.add(new THREE.HemisphereLight(0xd0d0d0, 0x131313, 2.1));
+    const roomEnvironment = new RoomEnvironment();
+    const environmentGenerator = new THREE.PMREMGenerator(renderer);
+    scene.environment = environmentGenerator.fromScene(roomEnvironment, 0.04).texture;
+    roomEnvironment.dispose();
+    environmentGenerator.dispose();
 
-    const keyLight = new THREE.DirectionalLight(0xe5e5e5, 3.5);
+    scene.add(new THREE.HemisphereLight(0xe4e8e4, 0x171b18, 1.25));
+
+    const keyLight = new THREE.DirectionalLight(0xfff4df, 3);
     keyLight.position.set(4, 9, 6);
     keyLight.castShadow = true;
     keyLight.shadow.mapSize.set(1024, 1024);
     scene.add(keyLight);
 
-    const greenLight = new THREE.PointLight(0x4ade80, 14, 12);
-    greenLight.position.set(-4, 3, -2);
-    scene.add(greenLight);
+    const fillLight = new THREE.DirectionalLight(0xd8e4e0, 1.6);
+    fillLight.position.set(-6, 4, -4);
+    scene.add(fillLight);
 
-    const yellowLight = new THREE.PointLight(0xfacc15, 11, 10);
-    yellowLight.position.set(3, 2, 4);
-    scene.add(yellowLight);
+    const rimLight = new THREE.PointLight(0x8db6bc, 3, 14);
+    rimLight.position.set(-3, 3, 5);
+    scene.add(rimLight);
 
     const assembly = new THREE.Group();
     assembly.rotation.set(-0.15, -0.3, 0);
     scene.add(assembly);
 
     const materials = {
-      board: new THREE.MeshStandardMaterial({ color: 0x1b241b, roughness: 0.58, metalness: 0.34 }),
-      edge: new THREE.MeshStandardMaterial({ color: 0x3c3e3c, roughness: 0.32, metalness: 0.82 }),
-      dark: new THREE.MeshStandardMaterial({ color: 0x151615, roughness: 0.34, metalness: 0.62 }),
-      metal: new THREE.MeshStandardMaterial({ color: 0xa9ada9, roughness: 0.26, metalness: 0.84 }),
-      silver: new THREE.MeshStandardMaterial({ color: 0xd5d5d5, roughness: 0.22, metalness: 0.8 }),
-      gold: new THREE.MeshStandardMaterial({ color: 0xfacc15, roughness: 0.36, metalness: 0.72 }),
+      board: new THREE.MeshStandardMaterial({ color: 0x1b2922, roughness: 0.86, metalness: 0.04 }),
+      edge: new THREE.MeshStandardMaterial({ color: 0x373c39, roughness: 0.42, metalness: 0.68 }),
+      dark: new THREE.MeshStandardMaterial({ color: 0x191c1b, roughness: 0.52, metalness: 0.28 }),
+      metal: new THREE.MeshStandardMaterial({ color: 0xaeb4b0, roughness: 0.34, metalness: 0.72 }),
+      silver: new THREE.MeshStandardMaterial({ color: 0xc3c8c4, roughness: 0.3, metalness: 0.7 }),
+      gold: new THREE.MeshStandardMaterial({ color: 0xb58a45, roughness: 0.48, metalness: 0.66 }),
+      fanBlade: new THREE.MeshStandardMaterial({ color: 0x737c78, roughness: 0.38, metalness: 0.52 }),
       cyan: new THREE.MeshStandardMaterial({
-        color: 0x86efac,
-        emissive: 0x16a34a,
-        emissiveIntensity: 1.15,
-        roughness: 0.25,
-        metalness: 0.35,
+        color: 0x719b98,
+        roughness: 0.48,
+        metalness: 0.42,
       }),
       amber: new THREE.MeshStandardMaterial({
-        color: 0xfde68a,
-        emissive: 0xca8a04,
-        emissiveIntensity: 1.1,
-        roughness: 0.25,
-        metalness: 0.3,
+        color: 0xc2a66b,
+        roughness: 0.5,
+        metalness: 0.38,
       }),
     };
 
@@ -93,7 +97,13 @@ const HardwareShowcase = () => {
       return mesh;
     };
 
-    const board = addBox(assembly, [7, 0.24, 4.8], [0, 0, 0], materials.board);
+    const board = new THREE.Mesh(
+      new THREE.RoundedBoxGeometry(7, 0.24, 4.8, 3, 0.1),
+      materials.board,
+    );
+    board.castShadow = true;
+    board.receiveShadow = true;
+    assembly.add(board);
     const boardEdges = new THREE.EdgesGeometry(board.geometry);
     const boardOutline = new THREE.LineSegments(
       boardEdges,
@@ -103,9 +113,9 @@ const HardwareShowcase = () => {
     assembly.add(boardOutline);
 
     const traceMaterial = new THREE.LineBasicMaterial({
-      color: 0x4ade80,
+      color: 0x607b68,
       transparent: true,
-      opacity: 0.52,
+      opacity: 0.42,
     });
     const traces = [
       [[-2.7, 0.125, -1.7], [-2.2, 0.125, -1.7], [-1.9, 0.125, -1.25], [-0.95, 0.125, -1.25]],
@@ -159,28 +169,44 @@ const HardwareShowcase = () => {
     const fanRotor = new THREE.Group();
     fanRotor.position.y = 0.2;
     cooler.add(fanRotor);
-    addCylinder(fanRotor, 0.22, 0.22, 0.1, [0, 0.04, 0], materials.metal, 32);
-    addCylinder(fanRotor, 0.1, 0.1, 0.11, [0, 0.095, 0], materials.cyan, 24);
+    addCylinder(fanRotor, 0.22, 0.22, 0.1, [0, 0.04, 0], materials.dark, 32);
+    addCylinder(fanRotor, 0.11, 0.11, 0.12, [0, 0.095, 0], materials.edge, 24);
+    const bladeShape = new THREE.Shape();
+    bladeShape.moveTo(-0.12, 0.12);
+    bladeShape.quadraticCurveTo(0.02, 0.18, 0.32, 0.68);
+    bladeShape.quadraticCurveTo(0.38, 0.78, 0.27, 0.76);
+    bladeShape.quadraticCurveTo(0.01, 0.59, -0.16, 0.34);
+    bladeShape.quadraticCurveTo(-0.2, 0.2, -0.12, 0.12);
+    const bladeGeometry = new THREE.ExtrudeGeometry(bladeShape, {
+      depth: 0.035,
+      bevelEnabled: true,
+      bevelSegments: 2,
+      steps: 1,
+      bevelSize: 0.018,
+      bevelThickness: 0.012,
+    });
+    bladeGeometry.rotateX(-Math.PI / 2);
     for (let blade = 0; blade < 7; blade += 1) {
-      const bladeMesh = addBox(
-        fanRotor,
-        [0.17, 0.045, 0.51],
-        [0, 0.04, 0.43],
-        blade % 2 === 0 ? materials.edge : materials.metal,
-      );
-      bladeMesh.rotation.y = (blade * Math.PI * 2) / 7 + 0.35;
+      const bladeMesh = new THREE.Mesh(bladeGeometry, materials.fanBlade);
+      bladeMesh.position.y = 0.035;
+      bladeMesh.rotation.y = (blade * Math.PI * 2) / 7;
+      bladeMesh.castShadow = true;
+      fanRotor.add(bladeMesh);
     }
 
     for (let stick = 0; stick < 4; stick += 1) {
-      const z = -1.38 + stick * 0.76;
-      addBox(assembly, [0.22, 0.12, 0.62], [1.32, 0.23, z], materials.edge);
-      addBox(assembly, [0.14, 0.52, 0.54], [1.32, 0.52, z], stick % 2 ? materials.dark : materials.edge);
-      addBox(assembly, [0.17, 0.035, 0.45], [1.32, 0.8, z], materials.cyan, { castShadow: false });
+      const x = 1.18 + stick * 0.38;
+      addBox(assembly, [0.13, 0.12, 1.65], [x, 0.22, 0.05], materials.edge);
+      addBox(assembly, [0.11, 0.58, 1.42], [x, 0.55, 0.05], materials.dark);
+      addBox(assembly, [0.12, 0.035, 1.22], [x, 0.86, 0.05], stick % 2 ? materials.metal : materials.edge, { castShadow: false });
+      for (let chip = 0; chip < 4; chip += 1) {
+        addBox(assembly, [0.025, 0.16, 0.22], [x + 0.067, 0.56, -0.48 + chip * 0.36], materials.dark);
+      }
     }
 
-    [-0.95, 0.1, 1.15].forEach((z, index) => {
-      addBox(assembly, [3.8, 0.11, 0.14], [-0.15, 0.22, z], materials.dark);
-      addBox(assembly, [3.1, 0.035, 0.045], [-0.25, 0.29, z], index === 1 ? materials.cyan : materials.gold);
+    [-1.05, -1.7, -2.35].forEach((x, index) => {
+      addBox(assembly, [0.13, 0.1, 3.55], [x, 0.22, 0.38], materials.dark);
+      addBox(assembly, [0.035, 0.035, 3.25], [x + 0.08, 0.28, 0.38], index === 1 ? materials.gold : materials.edge);
     });
 
     addBox(assembly, [0.48, 0.14, 1.8], [-1.78, 0.19, 0.2], materials.edge);
