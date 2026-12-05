@@ -1,8 +1,8 @@
 .hero-section {
   position: relative;
-  padding: 142px 24px 70px;
+  padding: 142px 24px 78px;
   background:
-    radial-gradient(ellipse at 74% 40%, rgba(18, 55, 89, 0.12), transparent 38%),
+    radial-gradient(ellipse at 74% 40%, rgba(56, 189, 248, 0.075), transparent 42%),
     linear-gradient(180deg, rgba(18, 19, 18, 0.5), transparent 75%);
 }
 
@@ -14,7 +14,7 @@
 
 .hero-container {
   display: flex;
-  max-width: 1300px;
+  max-width: 1240px;
   margin: 0 auto;
   flex-direction: column;
   gap: 25px;
@@ -22,9 +22,9 @@
 
 .hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   align-items: center;
-  gap: clamp(30px, 5vw, 72px);
+  gap: clamp(30px, 4vw, 60px);
   text-align: left;
 }
 
@@ -177,9 +177,10 @@
 }
 
 .prf-summary {
-  max-width: 1050px;
+  max-width: 720px;
   width: 100%;
-  margin: 0 auto;
+  margin: 0;
+  justify-self: end;
   border: 1px solid var(--border-subtle);
   border-radius: 8px;
   overflow: hidden;
@@ -230,7 +231,7 @@
 }
 
 .prf-terminal-body {
-  min-height: 155px;
+  min-height: 205px;
   padding: 19px 22px 16px;
   background:
     linear-gradient(rgba(56, 189, 248, 0.018) 1px, transparent 1px),
@@ -300,7 +301,7 @@
 
 @media (max-width: 1020px) {
   .hero-top {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
     gap: 24px;
   }
 
@@ -337,6 +338,10 @@
   .hero-metrics {
     max-width: 530px;
     text-align: left;
+  }
+
+  .prf-summary {
+    justify-self: center;
   }
 }
 
